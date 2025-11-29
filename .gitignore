@@ -1,0 +1,36 @@
+# Data files - too large for git
+data/raw/*
+data/processed/*
+*.csv
+*.zip
+*.parquet
+
+# Database credentials
+.env
+config.ini
+*.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+venv/
+env/
+
+# dbt
+dbt_project/target/
+dbt_project/dbt_packages/
+dbt_project/logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Models 
+data/models/*.pkl
+data/models/*.joblib
+
+# IDE
+.vscode/
+.idea/
